@@ -25,3 +25,7 @@
   - Além disso, nós definimos o MODO como os motores vão atuar. Para os motores das rodas, por exemplo, eles utilizam o encoder para saber as suas posições.
 - Ainda, nós definimos a velocidade dos motores do cotovelo e do ombro nesta parte do código, junto com o PID e o seu modo de atuação (se movimentar para posições determinadas).
 - Após as linhas 166 e 167, o código se inicia, sendo que a partir de agora, ocorrerá comandos para o robô, e não informações para ele entender os comandos, como foi até agora.
+
+**OpMode de Fato**
+
+**Telemetria**
