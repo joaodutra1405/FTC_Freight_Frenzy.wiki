@@ -1,3 +1,0 @@
-**OpMode de Fato**
-
-**Telemetria**
