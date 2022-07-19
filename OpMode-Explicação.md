@@ -4,7 +4,7 @@
     - _extends_ é quando uma classe "puxa" dados de outra, desde que esses dados não sejam privados.
     - Uma classe ser privada ou publica significa se os membros da classe definidos podem ou não ser acessados ou usados por outra classe.
 - Da linha 30 até a 48, são importados dados de outros arquivos que já são fornecidos pela FTC, facilitando o nosso serviço.
-- TODA DECLARAÇÃO ACABA EM **;**, NÃO SE ESQUEÇAM (exceto quando é um início de uma classe).
+- TODA DECLARAÇÃO ACABA EM **;** , NÃO SE ESQUEÇAM (exceto quando é um início de uma classe).
 - Telemetria (no código, _telemetry_) é a interface que aparece na Driver Station, onde aparecem os dados que nós queremos saber.
 
 **Declaração de Variáveis**
@@ -27,5 +27,9 @@
 - Após as linhas 166 e 167, o código se inicia, sendo que a partir de agora, ocorrerá comandos para o robô, e não informações para ele entender os comandos, como foi até agora.
 
 **OpMode de Fato**
+- O PosX, Pos Y e phi são as posições inicias do braço.
+- No Java, existe a função _if_, que testa uma condição e executa o código se aquilo for verdadeiro. A função _else_ ocorre após o _if_ e significa "senão", ou seja, se a condição não for verdadeira, esta função é executada.
+  - Das linhas 178 a 185, o que o código diz é: Se o botão X do controle 1 estiver pressionado, a velocidade do motor do carrossel será de 2800. Se esta condição não for verdadeira, o código vai analisar se o botão B está pressionado. Se sim, a velocidade do motor será de -2800. Se não, a velocidade do motor será 0.
+- 
 
 **Telemetria**
